@@ -34,7 +34,7 @@
             },
             "local": {
                 "title": "配置您的Tuya Local設備",
-                "description": "{device_name}[請按照這些說明找到您的裝置ID和 Local key]({devide_details_url})",
+                "description": "{device_name}[請按照這些說明找到您的裝置ID和 Local key]({device_details_url})",
                 "data": {
                     "host": "IP位址或主機名",
                     "device_id": "設備ID(或device_id網關,對於透過網關連接的設備）",
@@ -90,7 +90,7 @@
         "step": {
             "user": {
                 "title": "配置您的Tuya Local設備",
-                "description": "[請按照這些說明找到您的 Local key]({devide_details_url})",
+                "description": "[請按照這些說明找到您的 Local key]({device_details_url})",
                 "data": {
                     "host": "IP位址或主機名",
                     "local_key": "Local key",
